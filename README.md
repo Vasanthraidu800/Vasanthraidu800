@@ -10,7 +10,7 @@
 ---
 
 ## 🚀 About Me
-- 🎓 B.Tech CSE | **CGPA: 9.09**
+- 🎓 B.Tech CSE | **CGPA: 9.14**
 - 🧠 Strong in **DSA, OOP, Problem Solving**
 - 🤖 Passionate about **AI + Backend Systems**
 - 🏆 Hackathons | Competitive Programming  
